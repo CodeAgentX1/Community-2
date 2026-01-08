@@ -1,0 +1,83 @@
+.career {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* CHAP TOMON — IMG */
+.career-left {
+  width: 50%;
+  height: 518px;
+  background-image: url("/images/energy1.1/Smile-woman.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  overflow: hidden;
+}
+
+/* O‘NG TOMON — YOZUV */
+.career-right {
+  width: 50%;
+  height: 518px;
+  background-color: #f58a07;
+  padding: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 32px;
+
+  h2 {
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #ffffff;
+  }
+
+  button {
+    width: fit-content;
+    padding: 16px 32px;
+    background: #ffffff;
+    border: none;
+    color: #f58a07;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &:hover {
+      transform: translateY(-3px);
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .career {
+    flex-direction: column;
+  }
+
+  .career-left,
+  .career-right {
+    width: 100%;
+  }
+
+  .career-left {
+    height: 300px;
+    img {
+      width: 100%;
+      padding-bottom: 10px;
+    }
+  }
+
+  .career-right {
+    height: 418px;
+
+    padding: 30px 10px;
+
+    h2 {
+      font-size: 30px;
+      font-weight: 600;
+      line-height: 1.2;
+      color: #ffffff;
+    }
+  }
+}

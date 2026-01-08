@@ -1,0 +1,164 @@
+//Abstracts section //
+@use "../sass/abstracts/variables";
+@use "../sass/abstracts/mixins";
+
+//Base section //
+@use "../sass/base/typography";
+@use "../sass/base/reset";
+@use "../sass/base/utilities";
+
+//Layout section  //
+@use "../sass/layout/footer";
+@use "../sass/layout/forms";
+@use "../sass/layout/grid";
+@use "../sass/layout/header";
+@use "../sass/layout/navigation";
+@use "../sass/layout/sidebar";
+
+//Components section //
+@use "../sass/components/buttons";
+@use "../sass/components/card";
+@use "../sass/components/paragraph.scss";
+@use "../sass/components/carousel";
+@use "../sass/components/cover";
+@use "../sass/components/dropdown";
+@use "../sass/components/navbar-res";
+
+// Pages sections
+
+// Pages section in Home //
+@use "../sass/pages/home/home1";
+@use "../sass/pages/home/buildings";
+@use "../sass/pages/home/dream_works";
+@use "../sass/pages/home/energy1";
+@use "../sass/pages/home/experience";
+@use "../sass/pages/home/helping_clients";
+@use "../sass/pages/home/helps";
+@use "../sass/pages/home/background";
+
+//Pages section in About Us //
+@use "../sass/pages/about/dream1";
+@use "../sass/pages/about/energy2";
+@use "../sass/pages/about/home2";
+@use "../sass/pages/about/identification";
+@use "../sass/pages/about/team_work";
+
+// Pages section in Blog //
+@use "../sass/pages/blog/big_card";
+@use "../sass/pages/blog/home3";
+
+// Pages section in Blog Inner //
+@use "../sass/pages/blog_inner/about";
+
+// Pages section in Careers //
+@use "../sass/pages/careers/home4";
+@use "../sass/pages/careers/positions";
+
+// Pages section in Careers 2 //
+@use "../sass/pages/career2/apply_now";
+@use "../sass/pages/career2/details";
+@use "../sass/pages/career2/engineer2";
+
+// Pages section in Contact Us
+@use "../sass/pages/contact/location";
+
+// Pages section in Privacy Policy  //
+@use "../sass/pages/privacy/big_text";
+
+// Pages section in Services //
+@use "../sass/pages/services/artificial_intelligence";
+@use "../sass/pages/services/assessment";
+@use "../sass/pages/services/digitalization";
+@use "../sass/pages/services/dream";
+@use "../sass/pages/services/home5";
+@use "../sass/pages/services/smart";
+@use "../sass/pages/services/strategy";
+
+//Pages section in Experts
+@use "./pages/experts/expert";
+
+// Themes setion //
+@use "../sass/themes/admin";
+@use "../sass/themes/theme";
+@use "../sass/themes/dark_and_light";
+
+// Vendors section //
+@use "../sass/vendors/bootstrap";
+
+// //Abstracts section
+// @use "abstracts/variables";
+// @use "abstracts/mixins";
+
+// //Base section
+// @use "base/typography";
+// @use "base/reset";
+
+// //Layout section
+// @use "layout/footer";
+// @use "layout/forms";
+// @use "layout/grid";
+// @use "layout/header";
+// @use "layout/navigation";
+// @use "layout/sidebar";
+
+// //Components section
+// @use "components/buttons";
+// @use "components/card";
+// @use "components/carousel";
+// @use "components/cover";
+// @use "components/dropdown";
+
+// //Pages sections
+// // Home
+// @use "pages/home/home";
+// @use "pages/home/buildings";
+// @use "pages/home/dream_works";
+// @use "pages/home/energy";
+// @use "pages/home/experience";
+// @use "pages/home/helping_clients";
+// @use "pages/home/helps";
+
+// // About
+// @use "pages/about/dream";
+// @use "pages/about/energy";
+// @use "pages/about/home";
+// @use "pages/about/identification";
+// @use "pages/about/team_work";
+
+// // Blog
+// @use "pages/blog/big_card";
+// @use "pages/blog/home";
+
+// // Blog Inner
+// @use "pages/blog_inner/about";
+
+// // Careers
+// @use "pages/careers/home";
+// @use "pages/careers/positions";
+
+// // Career2
+// @use "pages/career2/apply_now";
+// @use "pages/career2/details";
+// @use "pages/career2/engineer";
+
+// // Contact
+// @use "pages/contact/location";
+
+// // Privacy
+// @use "pages/privacy/big_text";
+
+// // Services
+// @use "pages/services/artificial_intelligence";
+// @use "pages/services/assessment";
+// @use "pages/services/digitalization";
+// @use "pages/services/dream";
+// @use "pages/services/home";
+// @use "pages/services/smart";
+// @use "pages/services/strategy";
+
+// // Themes
+// @use "themes/admin";
+// @use "themes/theme";
+
+// // Vendors
+// @use "vendors/bootstrap";

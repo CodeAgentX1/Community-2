@@ -1,0 +1,109 @@
+.vision {
+  background: #dceaf5;
+  padding: 210px 20px 80px;
+
+  &__container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+
+  &__content {
+    .vision__meta {
+      font-size: 14px;
+      color: #6c7a89;
+      margin-bottom: 16px;
+
+      span {
+        &:not(:last-child)::after {
+          content: " • ";
+          margin: 0 6px;
+        }
+      }
+    }
+
+    h1 {
+      font-size: 48px;
+      line-height: 1.2;
+      font-weight: 700;
+      color: #0b2545;
+      margin-bottom: 24px;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.7;
+      color: #5a6b7b;
+      margin-bottom: 32px;
+      max-width: 500px;
+    }
+
+    .btn {
+      display: inline-block;
+      color: #ff6b35;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.3s;
+
+      &:hover {
+        transform: translateX(6px);
+      }
+    }
+  }
+
+  &__image {
+    img {
+      width: 100%;
+      height: auto;
+      border-radius: 16px;
+      object-fit: cover;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    }
+  }
+
+  /* =====================
+     TABLET
+  ===================== */
+  @media (max-width: 992px) {
+    padding: 180px 20px 60px;
+
+    &__container {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+
+    &__content {
+      h1 {
+        font-size: 40px;
+      }
+
+      p {
+        max-width: 100%;
+      }
+    }
+  }
+
+  /* =====================
+     MOBILE
+  ===================== */
+  @media (max-width: 576px) {
+    &__content {
+      h1 {
+        font-size: 32px;
+      }
+
+      p {
+        font-size: 15px;
+      }
+    }
+
+    &__image {
+      img {
+        border-radius: 12px;
+      }
+    }
+  }
+}

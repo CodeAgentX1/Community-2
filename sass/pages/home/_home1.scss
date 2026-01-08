@@ -1,0 +1,438 @@
+// $header-desktop: 120px;
+// $header-tablet: 100px;
+// $header-mobile: 80px;
+
+// .home {
+//   background-color: #dceaf5;
+//   padding-top: calc($header-desktop + 80px);
+//   padding-bottom: 100px;
+
+//   .home-section {
+//     display: flex;
+//     align-items: center;
+//     justify-content: space-between;
+//     gap: 80px;
+
+//     /* LEFT */
+//     .home-left {
+//       .solution {
+//         font-weight: 600;
+//         font-size: 58px;
+//         line-height: 72px;
+//         color: #1d3444;
+//         margin-bottom: 12px;
+//       }
+
+//       .home-text {
+//         font-size: 18px;
+//         line-height: 30px;
+//         max-width: 570px;
+//         margin-bottom: 30px;
+//         color: #5b5b5b;
+//       }
+
+//       .buttons-flex {
+//         display: flex;
+//         gap: 30px;
+//         margin-bottom: 30px;
+
+//         .services {
+//           font-weight: 600;
+//           font-size: 16px;
+//           padding: 18px 32px;
+//           border-radius: 27px;
+//           border: none;
+//           cursor: pointer;
+//         }
+
+//         .select1 {
+//           background: #f58a07;
+//           color: #fff;
+//         }
+
+//         .select2 {
+//           background: transparent;
+//           color: #1d3444;
+//         }
+//       }
+
+//       .logo-ispum-parent {
+//         .company {
+//           font-size: 18px;
+//           margin-bottom: 20px;
+//           color: rgba(57, 65, 73, 0.5);
+//         }
+
+//         .first-parent {
+//           display: flex;
+//           gap: 40px;
+//           flex-wrap: wrap;
+//         }
+//       }
+//     }
+
+//     /* RIGHT */
+//     .home-right {
+//       justify-content: center;
+
+//       .person {
+//         position: relative;
+
+//         img {
+//           max-width: 730px;
+//           height: auto;
+//           display: block;
+//           position: relative;
+//           z-index: 10;
+//         }
+
+//         .shape {
+//           position: absolute;
+//           bottom: 0;
+//           width: 130px;
+//           border-radius: 26px;
+//           background: rgba(245, 138, 7, 0.35);
+//         }
+
+//         .back {
+//           left: 18%;
+//           height: 340px;
+//         }
+
+//         .front {
+//           left: 58%;
+//           height: 290px;
+//         }
+//       }
+//     }
+//   }
+
+//   /* ================= TABLET ================= */
+//   @media (max-width: 1199px) {
+//     padding-top: calc($header-tablet + 60px);
+//     padding-bottom: 60px;
+
+//     .home-section {
+//       flex-direction: column;
+//       text-align: center;
+
+//       .home-left {
+//         .solution {
+//           font-size: 48px;
+//           line-height: 58px;
+//         }
+
+//         .buttons-flex {
+//           justify-content: center;
+//           flex-wrap: wrap;
+//         }
+
+//         .logo-ispum-parent {
+//           .first-parent {
+//             justify-content: center;
+//           }
+//         }
+//       }
+
+//       .home-right {
+//         .person img {
+//           max-width: 520px;
+//         }
+
+//         .back {
+//           height: 260px;
+//         }
+
+//         .front {
+//           height: 220px;
+//         }
+//       }
+//     }
+//   }
+
+//   /* ================= MOBILE ================= */
+//   @media (max-width: 767px) {
+//     padding-top: calc($header-mobile + 40px);
+//     padding-bottom: 40px;
+
+//     .home-section {
+//       gap: 30px;
+
+//       .home-left {
+//         .solution {
+//           font-size: 34px;
+//           line-height: 42px;
+//         }
+
+//         .home-text {
+//           font-size: 15px;
+//           line-height: 26px;
+//         }
+
+//         .buttons-flex {
+//           flex-direction: column;
+//           gap: 16px;
+//         }
+//       }
+
+//       .home-right {
+//         .person img {
+//           max-width: 320px;
+//         }
+
+//         .shape {
+//           width: 80px;
+//         }
+
+//         .back {
+//           left: 12%;
+//           height: 180px;
+//         }
+
+//         .front {
+//           left: 60%;
+//           height: 150px;
+//         }
+//       }
+//     }
+//   }
+// }
+
+$header-desktop: 120px;
+$header-tablet: 100px;
+$header-mobile: 80px;
+
+.home {
+  background-color: #dceaf5;
+  padding-top: calc($header-desktop + 80px);
+  padding-bottom: 100px;
+  padding-top: 200px;
+  .home-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+  }
+
+  /* ================= LEFT ================= */
+  .home-left {
+    flex: 1;
+
+    .solution {
+      font-weight: 600;
+      font-size: 58px;
+      line-height: 72px;
+      color: #1d3444;
+      margin-bottom: 12px;
+    }
+
+    .home-text {
+      font-size: 18px;
+      line-height: 30px;
+      max-width: 570px;
+      margin-bottom: 30px;
+      color: #5b5b5b;
+    }
+
+    .buttons-flex {
+      display: flex;
+      gap: 30px;
+      margin-bottom: 30px;
+
+      .services {
+        font-weight: 600;
+        font-size: 16px;
+        padding: 18px 32px;
+        border-radius: 27px;
+        border: none;
+        cursor: pointer;
+      }
+
+      .select1 {
+        background: #f58a07;
+        color: #fff;
+      }
+
+      .select2 {
+        background: transparent;
+        color: #1d3444;
+      }
+    }
+
+    .logo-ispum-parent {
+      .company {
+        font-size: 18px;
+        margin-bottom: 20px;
+        color: rgba(57, 65, 73, 0.5);
+      }
+
+      .first-parent {
+        display: flex;
+        gap: 40px;
+        flex-wrap: wrap;
+      }
+    }
+  }
+
+  /* ================= RIGHT ================= */
+  .home-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+
+    .person {
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      max-width: 600px;
+
+      img {
+        max-width: 730px;
+        height: auto;
+        display: block;
+        position: relative;
+        z-index: 5;
+      }
+
+      .shape {
+        position: absolute;
+        bottom: 10px;
+        width: 130px;
+        border-radius: 26px;
+        background: rgba(245, 138, 7, 0.35);
+        z-index: 1;
+      }
+
+      .back {
+        left: 18%;
+        height: 340px;
+      }
+
+      .front {
+        left: 58%;
+        height: 290px;
+      }
+    }
+  }
+
+  /* ================= TABLET ================= */
+  @media (max-width: 1199px) {
+    padding-bottom: 60px;
+    padding-top: 200px;
+    .home-section {
+      flex-direction: column;
+      text-align: center;
+      gap: 60px;
+    }
+
+    .home-left {
+      .solution {
+        font-size: 48px;
+        line-height: 58px;
+      }
+
+      .buttons-flex {
+        justify-content: center;
+        flex-wrap: wrap;
+        a {
+          .select1 {
+            padding: 13px 20px;
+            font-size: 14px;
+          }
+          .select2 {
+            font-size: 14px;
+          }
+        }
+      }
+
+      .logo-ispum-parent {
+        .first-parent {
+          justify-content: center;
+          img {
+            max-width: 80px;
+          }
+        }
+      }
+    }
+
+    .home-right {
+      .person {
+        img {
+          max-width: 520px;
+        }
+
+        .back {
+          height: 260px;
+          left: 22%;
+        }
+
+        .front {
+          height: 220px;
+          left: 55%;
+        }
+      }
+    }
+  }
+
+  /* ================= MOBILE ================= */
+  @media (max-width: 767px) {
+    padding-bottom: 40px;
+
+    .home-section {
+      gap: 30px;
+    }
+
+    .home-left {
+      .solution {
+        font-size: 34px;
+        line-height: 42px;
+      }
+
+      .home-text {
+        font-size: 15px;
+        line-height: 26px;
+      }
+
+      .buttons-flex {
+        flex-direction: column;
+        gap: 16px;
+        align-items: center;
+        button {
+          padding: 12px 27px;
+        }
+      }
+    }
+
+    .home-right {
+      .person {
+        justify-content: center;
+
+        img {
+          max-width: 320px;
+        }
+
+        .shape {
+          width: 80px;
+          bottom: 6px;
+        }
+
+        .back {
+          height: 180px;
+          left: 14%;
+        }
+
+        .front {
+          height: 150px;
+          left: 60%;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 1000px) {
+  main {
+    padding-top: 80px;
+  }
+}

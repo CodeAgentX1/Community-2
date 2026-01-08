@@ -1,0 +1,104 @@
+.main-card {
+  padding: 34px 0px;
+  display: flex;
+  gap: 40px;
+  .card-childs {
+    border-radius: 20px;
+    width: 410px;
+    height: 456px;
+    background-color: rgb(255, 255, 255);
+    .business {
+      width: 100%; // containerga sigadi
+      object-fit: cover; // rasmni deformatsiyasiz qoplaydi
+      display: block;
+      border-radius: 21px;
+      max-width: 400px;
+      height: 202px;
+    }
+  }
+  h3 {
+    padding-left: 20px;
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 26px;
+    letter-spacing: -3%;
+    max-width: 336px;
+    color: #0d1317;
+    padding-top: 17px;
+    margin-bottom: 15px;
+  }
+  p {
+    padding-left: 20px;
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 22px;
+    letter-spacing: 0%;
+    max-width: 370px;
+    color: #5b5b5b;
+    margin-bottom: 20px;
+  }
+  a {
+    padding-left: 20px;
+    text-decoration: none;
+    color: #f58a07;
+    cursor: pointer;
+    &:hover {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+// Responsive uchun media queries
+// Responsive uchun media queries
+@media screen and (max-width: 1200px) {
+  .main-card {
+    gap: 30px;
+  }
+
+  .card-childs {
+    .business {
+      max-width: 380px;
+      height: auto;
+    }
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .main-card {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .card-childs {
+    max-width: 90%;
+    margin-bottom: 30px;
+    .business {
+      width: 100%; // to‘liq kenglik
+      height: auto; // proporsiyani saqlaydi
+    }
+  }
+}
+
+@media (max-width: 500px) {
+  .main-card {
+    gap: 2px;
+  }
+  h3 {
+    font-size: 20px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+
+  .card-childs {
+    .business {
+      width: 100%;
+      height: 100px; // proporsiyani saqlab kichrayadi
+      max-width: 300px;
+    }
+  }
+}

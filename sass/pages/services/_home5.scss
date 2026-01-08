@@ -1,0 +1,270 @@
+.home5 {
+  padding-top: 200px;
+  padding-bottom: 50px;
+  .home5-section {
+    display: flex;
+    gap: 30px;
+    .home5-left {
+      padding-top: 50px;
+      h2 {
+        font-family: Poppins;
+        font-weight: 600;
+        font-size: 54px;
+        line-height: 72px;
+        letter-spacing: -3%;
+        color: #1d3444;
+        margin-bottom: 24px;
+      }
+      p {
+        font-family: Poppins;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 30px;
+        letter-spacing: 0%;
+        color: #5b5b5b;
+        margin-bottom: 32px;
+        max-width: 510px;
+      }
+      button {
+        padding: 18px 32px;
+        background-color: #f58a07;
+        font-family: Poppins;
+        font-weight: 600;
+        font-size: 16px;
+        line-height: 107%;
+        letter-spacing: 0px;
+        text-transform: capitalize;
+        color: azure;
+        border-radius: 27px;
+        border: none;
+      }
+    }
+    .home5-right {
+      position: relative; /* ichidagi absolute elementlar uchun */
+      width: 100%;
+      max-width: 600px;
+      img {
+        display: block;
+        width: 100%;
+        border-radius: 20px;
+      }
+
+      &::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 35%;
+        height: 100%;
+        background: rgba(214, 132, 0, 0.9); // 🔥 olovrang
+        z-index: 2;
+        border-top-left-radius: 20px;
+        border-bottom-left-radius: 20px;
+      }
+    }
+  }
+}
+
+@media (max-width: 1100px) {
+  .home5 {
+    .home5-section {
+      .home5-right {
+        img {
+          max-width: 400px;
+        }
+      }
+      .home5-left {
+        h2 {
+          font-family: Poppins;
+          font-weight: 600;
+          font-size: 49px;
+          line-height: 66px;
+          margin-bottom: 20px;
+        }
+        p {
+          font-family: Poppins;
+          font-weight: 500;
+          font-size: 18px;
+          line-height: 30px;
+          letter-spacing: 0%;
+          color: #5b5b5b;
+          margin-bottom: 32px;
+          max-width: 510px;
+        }
+        button {
+          padding: 18px 32px;
+          background-color: #f58a07;
+          font-family: Poppins;
+          font-weight: 600;
+          font-size: 16px;
+          line-height: 107%;
+          letter-spacing: 0px;
+          text-transform: capitalize;
+          color: azure;
+          border-radius: 27px;
+          border: none;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 900px) {
+  .home5 {
+    .home5-section {
+      padding-top: 120px;
+
+      .home5-right {
+        img {
+          max-width: 300px;
+        }
+      }
+      .home5-left {
+        h2 {
+          font-family: Poppins;
+          font-weight: 600;
+          font-size: 49px;
+          line-height: 66px;
+          margin-bottom: 20px;
+        }
+        p {
+          font-family: Poppins;
+          font-weight: 500;
+          font-size: 18px;
+          line-height: 30px;
+          letter-spacing: 0%;
+          color: #5b5b5b;
+          margin-bottom: 32px;
+          max-width: 510px;
+        }
+        button {
+          padding: 18px 32px;
+          background-color: #f58a07;
+          font-family: Poppins;
+          font-weight: 600;
+          font-size: 16px;
+          line-height: 107%;
+          letter-spacing: 0px;
+          text-transform: capitalize;
+          color: azure;
+          border-radius: 27px;
+          border: none;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 700px) {
+  .home5 {
+    .home5-section {
+      display: flex;
+      flex-direction: column-reverse; // 🔥 RASM BIRINCHI
+      align-items: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      .home5-right {
+        img {
+          max-width: 300px;
+        }
+      }
+      .home5-left {
+        h2 {
+          font-family: Poppins;
+          font-weight: 600;
+          font-size: 49px;
+          line-height: 66px;
+          margin-bottom: 20px;
+        }
+        p {
+          font-family: Poppins;
+          font-weight: 500;
+          font-size: 18px;
+          line-height: 30px;
+          letter-spacing: 0%;
+          color: #5b5b5b;
+          margin-bottom: 32px;
+          max-width: 510px;
+        }
+        button {
+          padding: 18px 32px;
+          background-color: #f58a07;
+          font-family: Poppins;
+          font-weight: 600;
+          font-size: 16px;
+          line-height: 107%;
+          letter-spacing: 0px;
+          text-transform: capitalize;
+          color: azure;
+          border-radius: 27px;
+          border: none;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 500px) {
+  .home5 {
+    padding: 150px 0px 50px;
+    .home5-section {
+      flex-wrap: wrap;
+
+      .home5-right {
+        .column {
+          width: 154px;
+          height: 159px;
+          border-radius: 20px;
+        }
+        img {
+          max-width: 300px;
+          padding-left: 40px;
+        }
+      }
+      .home5-left {
+        h2 {
+          font-family: Poppins;
+          font-weight: 600;
+          font-size: 36px;
+          line-height: 50px;
+          margin-bottom: 105x;
+        }
+        p {
+          text-align: center;
+          font-family: Poppins;
+          font-weight: 500;
+          font-size: 15px;
+          line-height: 30px;
+          letter-spacing: 0%;
+          color: #5b5b5b;
+          margin-bottom: 24px;
+          max-width: 510px;
+        }
+        a {
+          display: flex;
+          justify-content: center; /* gorizontal */
+          align-items: center; /* vertikal */
+          text-decoration: none;
+          button {
+            display: flex;
+            justify-content: center; /* gorizontal */
+            align-items: center; /* vertikal */
+            text-align: center;
+            justify-content: center;
+            padding: 18px 32px;
+            background-color: #f58a07;
+            font-family: Poppins;
+            font-weight: 600;
+            font-size: 16px;
+            line-height: 107%;
+            letter-spacing: 0px;
+            text-transform: capitalize;
+            color: azure;
+            border-radius: 27px;
+            border: none;
+          }
+        }
+      }
+    }
+  }
+}

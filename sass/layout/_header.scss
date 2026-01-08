@@ -1,0 +1,257 @@
+// header {
+//   position: fixed;
+//   top: 0;
+//   width: 100%;
+//   min-height: 120px; // ❗ MUHIM
+//   display: flex;
+//   align-items: center;
+//   background-color: rgb(212, 227, 227);
+//   z-index: 1000;
+
+//   nav {
+//     display: flex;
+//     justify-content: space-between;
+//     align-items: center;
+
+//     .logo {
+//       text-decoration: none;
+//       color: #063255;
+//       font-size: 28px;
+//       font-weight: 700;
+//     }
+
+//     .nav-list {
+//       display: flex;
+//       gap: 32px;
+//       align-items: center;
+//       list-style: none;
+
+//       .nav-links {
+//         position: relative;
+//         color: var(--nav-link-color);
+//         text-decoration: none;
+//         font-weight: 600;
+//         font-family: Poppins;
+//         transition: color 0.3s;
+
+//         &:hover {
+//           color: var(--nav-link-hover);
+//         }
+
+//         &::after {
+//           content: "";
+//           position: absolute;
+//           left: 0;
+//           bottom: -3px;
+//           width: 0%;
+//           height: 2px;
+//           background-color: var(--nav-link-hover);
+//           transition: width 0.3s ease;
+//         }
+
+//         &:hover::after {
+//           width: 100%;
+//         }
+//       }
+
+//       .clone-btn {
+//         padding: 12px 20px;
+//         font-weight: 600;
+//         font-size: 14px;
+//         border-radius: 30px;
+//         background-color: #e6d4be;
+//         color: #f58a07;
+//         border: none;
+//         cursor: pointer;
+//       }
+//     }
+//     .menu-btn {
+//       cursor: pointer;
+//       border: none;
+//       display: none;
+//       background-color: transparent;
+//       max-width: 35px;
+//     }
+//   }
+// }
+
+// @media (max-width: 974px) {
+//   header {
+//     nav {
+//       .nav-list {
+//         .nav-links {
+//           display: none;
+//         }
+//       }
+//       .menu-btn {
+//         display: block;
+//       }
+//     }
+//   }
+// }
+
+// @media (max-width: 604px) {
+//   header {
+//     nav {
+//       .nav-list {
+//         .nav-links {
+//           display: none;
+//         }
+//         .clone-btn {
+//           display: none;
+//         }
+//       }
+//       .menu-btn {
+//         display: block;
+//       }
+//     }
+//   }
+// }
+
+/* ================= ROOT HEADER HEIGHT ================= */
+:root {
+  --header-height: 120px;
+}
+
+@media (max-width: 974px) {
+  :root {
+    --header-height: 100px;
+  }
+}
+
+@media (max-width: 604px) {
+  :root {
+    --header-height: 80px;
+  }
+}
+
+/* ================= HEADER ================= */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--header-height); // 🔥 MUAMMO SHU YERDA HAL BO‘LDI
+  z-index: 1000;
+
+  background-color: rgb(212, 227, 227);
+
+  display: flex;
+  align-items: center;
+
+  nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .logo {
+      text-decoration: none;
+      color: #063255;
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    .nav-list {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+      list-style: none;
+
+      .nav-links {
+        position: relative;
+        color: var(--nav-link-color);
+        text-decoration: none;
+        font-weight: 600;
+        font-family: Poppins;
+        transition: color 0.3s;
+
+        &:hover {
+          color: var(--nav-link-hover);
+        }
+
+        &::after {
+          content: "";
+          position: absolute;
+          left: 0;
+          bottom: -3px;
+          width: 0%;
+          height: 2px;
+          background-color: var(--nav-link-hover);
+          transition: width 0.3s ease;
+        }
+
+        &:hover::after {
+          width: 100%;
+        }
+      }
+
+      .clone-btn {
+        padding: 12px 20px;
+        font-weight: 600;
+        font-size: 14px;
+        border-radius: 30px;
+        background-color: #e6d4be;
+        color: #f58a07;
+        border: none;
+        cursor: pointer;
+        transition: transform 0.3s;
+
+        &:hover {
+          transform: translateY(-2px);
+        }
+      }
+    }
+
+    .menu-btn {
+      cursor: pointer;
+      border: none;
+      display: none;
+      background-color: transparent;
+      max-width: 35px;
+    }
+  }
+}
+
+/* ================= BODY OFFSET (ENG MUHIM) ================= */
+body {
+  padding-top: var(--header-height);
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 974px) {
+  header {
+    nav {
+      .nav-list {
+        .nav-links {
+          display: none;
+        }
+      }
+
+      .menu-btn {
+        display: block;
+      }
+    }
+  }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 604px) {
+  header {
+    nav {
+      .nav-list {
+        .nav-links {
+          display: none;
+        }
+
+        .clone-btn {
+          display: none;
+        }
+      }
+
+      .menu-btn {
+        display: block;
+      }
+    }
+  }
+}

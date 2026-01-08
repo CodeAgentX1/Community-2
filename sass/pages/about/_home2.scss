@@ -1,0 +1,294 @@
+.home2 {
+  padding-top: 230px;
+  padding-bottom: 50px;
+  .home2-section {
+    display: flex;
+    gap: 30px;
+    .home2-left {
+      padding-top: 50px;
+      h2 {
+        font-family: Poppins;
+        font-weight: 600;
+        font-size: 54px;
+        line-height: 72px;
+        letter-spacing: -3%;
+        color: #1d3444;
+        margin-bottom: 24px;
+      }
+      p {
+        font-family: Poppins;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 30px;
+        letter-spacing: 0%;
+        color: #5b5b5b;
+        margin-bottom: 32px;
+        max-width: 510px;
+      }
+      button {
+        padding: 18px 32px;
+        background-color: #f58a07;
+        font-family: Poppins;
+        font-weight: 600;
+        font-size: 16px;
+        line-height: 107%;
+        letter-spacing: 0px;
+        text-transform: capitalize;
+        color: azure;
+        border-radius: 27px;
+        border: none;
+      }
+    }
+    .new-home {
+      position: relative; /* ichidagi absolute elementlar uchun */
+      width: 100%;
+      max-width: 6000px;
+      img {
+        display: block;
+        width: 120%;
+        border-radius: 25px;
+      }
+
+      &::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 35%;
+        height: 100%;
+        background: rgba(214, 132, 0, 0.9); // 🔥 olovrang
+        z-index: 2;
+        border-top-left-radius: 25px;
+        border-bottom-left-radius: 25px;
+      }
+    }
+  }
+}
+
+@media (max-width: 1100px) {
+  .home2 {
+    .home2-section {
+      .home2-right {
+        img {
+          max-width: 400px;
+        }
+      }
+      .home2-left {
+        h2 {
+          font-family: Poppins;
+          font-weight: 600;
+          font-size: 49px;
+          line-height: 66px;
+          margin-bottom: 20px;
+        }
+        p {
+          font-family: Poppins;
+          font-weight: 500;
+          font-size: 18px;
+          line-height: 30px;
+          letter-spacing: 0%;
+          color: #5b5b5b;
+          margin-bottom: 32px;
+          max-width: 510px;
+        }
+        button {
+          padding: 18px 32px;
+          background-color: #f58a07;
+          font-family: Poppins;
+          font-weight: 600;
+          font-size: 16px;
+          line-height: 107%;
+          letter-spacing: 0px;
+          text-transform: capitalize;
+          color: azure;
+          border-radius: 27px;
+          border: none;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 900px) {
+  .home2 {
+    .home2-section {
+      .home2-right {
+        img {
+          max-width: 300px;
+        }
+      }
+      .home2-left {
+        h2 {
+          font-family: Poppins;
+          font-weight: 600;
+          font-size: 49px;
+          line-height: 66px;
+          margin-bottom: 20px;
+        }
+        p {
+          font-family: Poppins;
+          font-weight: 500;
+          font-size: 18px;
+          line-height: 30px;
+          letter-spacing: 0%;
+          color: #5b5b5b;
+          margin-bottom: 32px;
+          max-width: 510px;
+        }
+        button {
+          padding: 18px 32px;
+          background-color: #f58a07;
+          font-family: Poppins;
+          font-weight: 600;
+          font-size: 16px;
+          line-height: 107%;
+          letter-spacing: 0px;
+          text-transform: capitalize;
+          color: azure;
+          border-radius: 27px;
+          border: none;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 700px) {
+  .home2 {
+    .home2-section {
+      flex-wrap: wrap;
+      .home2-right {
+        img {
+          max-width: 300px;
+        }
+      }
+      .home2-left {
+        h2 {
+          font-family: Poppins;
+          font-weight: 600;
+          font-size: 49px;
+          line-height: 66px;
+          margin-bottom: 20px;
+        }
+        p {
+          font-family: Poppins;
+          font-weight: 500;
+          font-size: 18px;
+          line-height: 30px;
+          letter-spacing: 0%;
+          color: #5b5b5b;
+          margin-bottom: 32px;
+          max-width: 510px;
+        }
+        button {
+          padding: 18px 32px;
+          background-color: #f58a07;
+          font-family: Poppins;
+          font-weight: 600;
+          font-size: 16px;
+          line-height: 107%;
+          letter-spacing: 0px;
+          text-transform: capitalize;
+          color: azure;
+          border-radius: 27px;
+          border: none;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 500px) {
+  .home2 {
+    padding: 150px 0px 50px;
+    .home2-section {
+      flex-wrap: wrap;
+      .home2-right {
+        .column {
+          width: 154px;
+          height: 159px;
+          border-radius: 20px;
+        }
+        img {
+          max-width: 300px;
+          padding-left: 40px;
+        }
+      }
+      .home2-left {
+        h2 {
+          font-family: Poppins;
+          font-weight: 600;
+          font-size: 36px;
+          line-height: 50px;
+          margin-bottom: 105x;
+        }
+        p {
+          text-align: center;
+          font-family: Poppins;
+          font-weight: 500;
+          font-size: 15px;
+          line-height: 30px;
+          letter-spacing: 0%;
+          color: #5b5b5b;
+          margin-bottom: 24px;
+          max-width: 510px;
+        }
+        a {
+          display: flex;
+          justify-content: center; /* gorizontal */
+          align-items: center; /* vertikal */
+          text-decoration: none;
+          button {
+            display: flex;
+            justify-content: center; /* gorizontal */
+            align-items: center; /* vertikal */
+            text-align: center;
+            justify-content: center;
+            padding: 18px 32px;
+            background-color: #f58a07;
+            font-family: Poppins;
+            font-weight: 600;
+            font-size: 16px;
+            line-height: 107%;
+            letter-spacing: 0px;
+            text-transform: capitalize;
+            color: azure;
+            border-radius: 27px;
+            border: none;
+          }
+        }
+      }
+    }
+  }
+}
+
+.home9 {
+  padding-top: 50px;
+  padding-bottom: 60px;
+}
+.home2-right {
+  position: relative; /* ichidagi absolute elementlar uchun */
+
+  img {
+    height: auto;
+    display: block;
+  }
+
+  .column {
+    position: absolute;
+    right: -40px; /* o‘ng past burchak */
+    bottom: -40px; /* pastdan chiqishi */
+    width: 284px;
+    height: 289px;
+    border-radius: 20px;
+
+    /* Glassmorphism */
+    background: rgba(255, 162, 0, 0.3); /* shaffof rang */
+    backdrop-filter: blur(20px); /* orqa fonni xiralashtirish */
+    -webkit-backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255, 255, 255, 0.2); /* optional: yanada “glass” ko‘rinishi */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1); /* optional: biroz chuqurlik */
+    z-index: 2; /* rasm ustida chiqishi uchun */
+  }
+}

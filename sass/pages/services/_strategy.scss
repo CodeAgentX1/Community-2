@@ -1,0 +1,111 @@
+.feature {
+  padding: 50px 0;
+  background: #fff;
+
+  .feature-container {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+  }
+
+  /* RASM TOMON */
+  .feature-image {
+    position: relative;
+    flex: 1;
+
+    img {
+      width: 100%;
+      border-radius: 20px;
+      display: block;
+      filter: grayscale(100%);
+    }
+
+    .orange-box {
+      position: absolute;
+      left: -50px;
+      top: 40%;
+      width: 96px;
+      height: 95px;
+      background: rgba(214, 132, 0, 0.9); // 🔥 olovrangss
+      border-radius: 12px;
+      z-index: 9;
+    }
+  }
+
+  /* TEXT TOMON */
+  .feature-content {
+    flex: 1;
+
+    h3 {
+      font-family: Poppins;
+      font-size: 36px;
+      font-weight: 600;
+      color: #1d3444;
+      margin-bottom: 16px;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 28px;
+      color: #5b5b5b;
+      margin-bottom: 20px;
+    }
+
+    ul {
+      padding-left: 18px;
+
+      li {
+        font-size: 15px;
+        color: #1d3444;
+        margin-bottom: 10px;
+        list-style: disc;
+      }
+    }
+  }
+}
+
+/* 📱 TABLET */
+@media (max-width: 900px) {
+  .feature {
+    .feature-container {
+      gap: 40px;
+    }
+
+    .feature-content {
+      h3 {
+        font-size: 30px;
+      }
+    }
+  }
+}
+
+/* 📱 MOBILE */
+@media (max-width: 600px) {
+  .feature {
+    padding: 70px 0;
+
+    .feature-container {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .feature-image {
+      .orange-box {
+        left: 10px;
+        top: -15px;
+        width: 60px;
+        height: 60px;
+      }
+    }
+
+    .feature-content {
+      h3 {
+        font-size: 26px;
+      }
+
+      ul {
+        list-style-position: inside;
+      }
+    }
+  }
+}

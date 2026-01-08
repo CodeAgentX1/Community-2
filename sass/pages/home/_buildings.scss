@@ -1,0 +1,253 @@
+.buildings {
+  padding-top: 60px;
+  padding-bottom: 90px;
+  background-color: #edf7ff;
+
+  .buildings-section {
+    .buildings-text {
+      padding-bottom: 64px;
+      display: flex;
+      gap: 50px;
+      h2 {
+        font-family: Poppins;
+        font-weight: 600;
+        font-size: 36px;
+        line-height: 44px;
+        letter-spacing: -3%;
+        max-width: 619px;
+        color: #0d1317;
+      }
+      p {
+        font-family: Poppins;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 30px;
+        letter-spacing: 0%;
+        max-width: 620px;
+        color: #1d3444;
+      }
+    }
+    .second-card {
+      display: flex;
+      gap: 38px;
+      .second-childs {
+        padding: 42px 10px 10px 39px;
+
+        background-color: #ffffff;
+        width: 407px;
+        height: 234px;
+        border-radius: 20px;
+        img {
+          margin-bottom: 10px;
+        }
+        h3 {
+          font-family: Poppins;
+          font-weight: 600;
+          font-size: 24px;
+          line-height: 107%;
+          letter-spacing: -3%;
+          color: #0d1317;
+          margin-bottom: 13px;
+        }
+        p {
+          font-family: Poppins;
+          font-weight: 500;
+          font-size: 16px;
+          line-height: 28px;
+          letter-spacing: 0%;
+          color: #5b5b5b;
+          max-width: 336px;
+        }
+      }
+    }
+  }
+}
+
+// 1200px gacha (katta ekran)
+@media (max-width: 1200px) {
+  .buildings-section {
+    gap: 40px;
+
+    .buildings-text {
+      h2 {
+        font-size: 32px;
+        line-height: 40px;
+      }
+      p {
+        font-size: 16px;
+        line-height: 26px;
+      }
+    }
+
+    .second-card {
+      gap: 30px;
+      flex-wrap: wrap; // kartochkalar qatorga sigadi
+
+      .second-childs {
+        width: calc(33.333% - 20px); // 3 kartochka bir qatorda, gap hisoblangan
+        padding: 20px;
+
+        img {
+          width: 100%;
+          max-width: 30px; // rasm kattaligi card ichida
+          height: auto;
+          display: block;
+          margin-bottom: 15px;
+        }
+
+        h3 {
+          font-size: 20px;
+        }
+        p {
+          font-size: 15px;
+          line-height: 24px;
+          max-width: 100%;
+        }
+      }
+    }
+  }
+}
+
+// 900px gacha (tablet)
+@media (max-width: 900px) {
+  .buildings-section {
+    flex-direction: column;
+    gap: 30px;
+    .buildings-text {
+      flex-wrap: wrap;
+    }
+    .second-card {
+      flex-direction: column;
+      gap: 25px;
+      display: flex;
+      justify-content: center; // gorizontal markaz
+      align-items: center; // vertikal markaz (kerak bo‘lsa)
+      gap: 30px;
+      flex-wrap: wrap;
+      .second-childs {
+        width: 100%; // vertikal joylashuv
+        max-width: 100%;
+        padding: 22px 10px 10px 29px;
+
+        img {
+          max-width: 34px;
+        }
+
+        h3 {
+          font-size: 18px;
+          text-align: center;
+        }
+        p {
+          font-size: 14px;
+          line-height: 22px;
+          padding-bottom: 10px;
+          padding-right: 10px;
+        }
+      }
+    }
+
+    .buildings-text {
+      h2 {
+        font-size: 28px;
+        line-height: 36px;
+      }
+      p {
+        font-size: 15px;
+        line-height: 24px;
+      }
+    }
+  }
+}
+
+@media (max-width: 500px) {
+  .buildings {
+    .buildings-section {
+      gap: 20px;
+
+      .second-card {
+        gap: 20px;
+
+        display: flex;
+
+        justify-content: center; // gorizontal markaz
+
+        align-items: center; // vertikal markaz (kerak bo‘lsa)
+
+        gap: 30px;
+
+        flex-wrap: wrap;
+
+        .second-childs {
+          width: 300px;
+          height: 150px;
+          padding: 22px 5px 5px 20px;
+
+          .flex2 {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            img {
+              max-width: 30px;
+            }
+            h3 {
+              font-size: 16px;
+            }
+          }
+
+          p {
+            font-size: 13px;
+            line-height: 20px;
+            padding-bottom: 5px;
+          }
+        }
+      }
+
+      .buildings-text {
+        h2 {
+          font-size: 22px;
+          line-height: 38px;
+        }
+        p {
+          font-size: 14px;
+          line-height: 20px;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 400px) {
+  .buildings {
+    .buildings-section {
+      gap: 20px;
+
+      .second-card {
+        gap: 20px;
+
+        .second-childs {
+          img {
+            max-width: 30px;
+          }
+          h3 {
+            font-size: 16px;
+          }
+          p {
+            font-size: 13px;
+            line-height: 20px;
+          }
+        }
+      }
+
+      .buildings-text {
+        h2 {
+          font-size: 18px;
+          line-height: 36px;
+        }
+        p {
+          font-size: 14px;
+          line-height: 20px;
+        }
+      }
+    }
+  }
+}

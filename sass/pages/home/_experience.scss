@@ -1,0 +1,165 @@
+.experience {
+  padding: 96px 0px 80px;
+  background-color: white;
+  .experience-section {
+    .experience-parent {
+      display: flex;
+
+      .experience-left {
+        padding-top: 70px;
+        .experience-text {
+          h2 {
+            font-family: Poppins;
+            font-weight: 600;
+            font-size: 48px;
+            line-height: 56px;
+            letter-spacing: -3%;
+            color: #0d1317;
+            max-width: 596px;
+            margin-bottom: 32px;
+          }
+          p {
+            font-family: Poppins;
+            font-weight: 500;
+            font-size: 18px;
+            line-height: 30px;
+            letter-spacing: 0%;
+            color: #5b5b5b;
+            max-width: 510px;
+          }
+        }
+        .awards {
+          display: flex;
+          gap: 25px;
+          padding-top: 25px;
+          .awards-childs {
+            h3 {
+              font-size: 36px;
+              color: #f58a07;
+            }
+            h4 {
+              font-family: Poppins;
+              font-weight: 600;
+              font-size: 24px;
+              line-height: 107%;
+              letter-spacing: -3%;
+              color: #0d1317;
+              max-width: 195px;
+              margin: 10px 0px 10px;
+            }
+            p {
+              font-family: Poppins;
+              font-weight: 500;
+              font-size: 16px;
+              line-height: 28px;
+              letter-spacing: 0%;
+              max-width: 264px;
+              color: #5b5b5b;
+            }
+          }
+        }
+      }
+      .experience-right {
+        position: relative; /* ichidagi absolute elementlar uchun */
+        width: 100%;
+        max-width: 600px;
+        img {
+          display: block;
+          width: 100%;
+          border-radius: 25px;
+        }
+
+        &::before {
+          content: "";
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 35%;
+          height: 100%;
+          background: rgba(214, 132, 0, 0.9); // 🔥 olovrang
+          z-index: 2;
+          border-top-left-radius: 25px;
+          border-bottom-left-radius: 25px;
+        }
+      }
+    }
+  }
+}
+
+/* ================== RESPONSIVE ================== */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .experience {
+    padding: 30px 0px;
+    .experience-parent {
+      gap: 40px;
+    }
+
+    .experience-left {
+      padding-top: 40px;
+    }
+
+    .experience-right img {
+      max-width: 100%;
+    }
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .experience {
+    padding: 60px 0;
+
+    .experience-parent {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .experience-left {
+      padding-top: 0;
+
+      .experience-text {
+        h2 {
+          font-size: 34px;
+          line-height: 42px;
+          max-width: 100%;
+        }
+
+        p {
+          font-size: 16px;
+          line-height: 26px;
+          max-width: 100%;
+        }
+      }
+
+      .awards {
+        justify-content: center;
+        flex-wrap: wrap;
+        .awards-childs {
+          h4 {
+            text-align: center;
+            padding-left: 40px;
+          }
+        }
+      }
+    }
+
+    .experience-right {
+      margin-top: 30px;
+
+      img {
+        width: 100%;
+        max-width: 420px;
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .experience .experience-left .experience-text h2 {
+    font-size: 24px !important;
+    line-height: 36px !important;
+  }
+}

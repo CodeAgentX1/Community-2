@@ -1,0 +1,167 @@
+.settings {
+  position: relative;
+  display: inline-block;
+  font-family: "Poppins", sans-serif;
+
+  &__btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    color: #063255;
+    font-weight: 600;
+    position: relative;
+    cursor: pointer;
+    transition: 0.3s;
+
+    .arrow-icon {
+      width: 16px;
+      height: 16px;
+      transition: transform 0.3s;
+    }
+
+    &.active .arrow-icon {
+      transform: rotate(180deg);
+    }
+  }
+
+  &__dropdown {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    width: 280px;
+    background: #edf7ff;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 12px 30px rgba(6, 50, 85, 0.2);
+    display: none;
+    z-index: 999;
+
+    &.active {
+      display: block;
+    }
+
+    .settings__item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+
+      span {
+        font-family: Poppins;
+        font-size: 16px;
+        line-height: 24px;
+        font-weight: 600;
+        color: #063255;
+      }
+
+      .settings__select {
+        position: relative;
+        width: 140px; // kengaytirdim, ruscha matn sigishi uchun
+
+        &-btn {
+          width: 100%;
+          background: #c6ccce;
+          color: #261616;
+          border: none;
+          border-radius: 8px;
+          padding: 6px 10px;
+          cursor: pointer;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          font-weight: 500;
+          transition: 0.3s;
+
+          &:hover {
+            background: #d7901e;
+            color: white;
+          }
+
+          .arrow-icon {
+            width: 14px;
+            height: 14px;
+            transition: transform 0.3s;
+          }
+        }
+
+        &-dropdown {
+          position: absolute;
+          top: calc(100% + 6px);
+          left: 0;
+          width: 100%;
+          background: #edf7ff;
+          border-radius: 8px;
+          box-shadow: 0 8px 20px rgba(6, 50, 85, 0.15);
+          display: none;
+          flex-direction: column;
+          z-index: 10;
+          list-style: none;
+
+          li {
+            padding: 8px 10px;
+            cursor: pointer;
+            font-family: Poppins;
+            font-weight: 600;
+            font-size: 16px;
+            color: #063255;
+            border-radius: 10px;
+
+            &:hover {
+              background: #f58a07;
+              color: #edf7ff;
+            }
+          }
+        }
+
+        &.active {
+          .settings__select-dropdown {
+            display: flex;
+          }
+
+          .arrow-icon {
+            transform: rotate(180deg);
+          }
+        }
+      }
+    }
+  }
+}
+
+/* Toggle switch */
+.switch {
+  position: relative;
+  width: 42px;
+  height: 22px;
+
+  input {
+    display: none;
+  }
+
+  .slider {
+    position: absolute;
+    inset: 0;
+    background: #063255;
+    border-radius: 20px;
+    cursor: pointer;
+
+    &::before {
+      content: "";
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      left: 2px;
+      top: 2px;
+      background: #edf7ff;
+      border-radius: 50%;
+    }
+  }
+
+  input:checked + .slider {
+    background: #f58a07;
+
+    &::before {
+      transform: translateX(20px);
+    }
+  }
+}

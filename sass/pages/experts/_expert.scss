@@ -1,0 +1,421 @@
+$orange: #f58a07;
+$dark: #063255;
+$soft: #a8bccc;
+$white: #ffffff;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: $white;
+  color: $dark;
+}
+
+.detail {
+  overflow: hidden;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 100px;
+  background: linear-gradient(120deg, $dark, #041f35);
+  color: $white;
+  gap: 150px;
+
+  .hero-text {
+    max-width: 600px;
+    animation: fadeUp 1s ease;
+
+    .tag {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 8px 20px;
+      border-radius: 30px;
+      font-size: 14px;
+    }
+
+    h1 {
+      font-size: 64px;
+      margin: 25px 0;
+    }
+
+    p {
+      font-size: 20px;
+      opacity: 0.9;
+      margin-bottom: 40px;
+    }
+  }
+
+  .hero-img img {
+    width: 420px;
+    border-radius: 30px;
+    box-shadow: 0 40px 80px rgba(0, 0, 0, 0.5);
+    animation: fadeRight 1s ease;
+  }
+}
+
+.btn-main {
+  background: $orange;
+  color: $white;
+  padding: 16px 45px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+  }
+}
+
+/* ABOUT */
+.about {
+  background: $soft;
+  padding: 120px 20%;
+  text-align: center;
+
+  h2 {
+    font-size: 48px;
+    margin-bottom: 30px;
+  }
+
+  p {
+    margin-bottom: 20px;
+    font-size: 22px;
+  }
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 100px 80px;
+  background: $white;
+
+  .stat {
+    text-align: center;
+
+    h3 {
+      font-size: 56px;
+      color: $orange;
+    }
+
+    span {
+      font-size: 18px;
+    }
+  }
+}
+
+/* SKILLS */
+.skills {
+  background: $dark;
+  color: $white;
+  padding: 120px 80px;
+  text-align: center;
+
+  h2 {
+    font-size: 48px;
+    margin-bottom: 50px;
+  }
+
+  .skill-box {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    div {
+      padding: 30px 50px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      font-size: 20px;
+      transition: 0.3s;
+
+      &:hover {
+        background: $orange;
+        transform: translateY(-10px);
+      }
+    }
+  }
+}
+
+/* GALLERY */
+.gallery {
+  padding: 120px 80px;
+  text-align: center;
+
+  h2 {
+    font-size: 48px;
+    margin-bottom: 40px;
+  }
+
+  .imgs {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    img {
+      width: 320px;
+      border-radius: 25px;
+      transition: 0.4s;
+
+      &:hover {
+        transform: scale(1.08);
+      }
+    }
+  }
+}
+
+/* OTHERS */
+.others {
+  background: $soft;
+  padding: 120px 80px;
+  text-align: center;
+
+  h2 {
+    font-size: 42px;
+    margin-bottom: 40px;
+  }
+
+  .links {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+
+    a {
+      font-size: 22px;
+      color: $dark;
+      text-decoration: none;
+      position: relative;
+
+      &::after {
+        content: "";
+        width: 0;
+        height: 3px;
+        background: $orange;
+        position: absolute;
+        left: 0;
+        bottom: -8px;
+        transition: 0.3s;
+      }
+
+      &:hover::after {
+        width: 100%;
+      }
+    }
+  }
+}
+
+/* ANIMATIONS */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeRight {
+  from {
+    opacity: 0;
+    transform: translateX(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* =========================
+   RESPONSIVE — WOW LEVEL
+========================= */
+
+/* 🔹 LARGE DESKTOP (1600px+) */
+@media (min-width: 1600px) {
+  .hero {
+    padding: 140px 160px;
+    gap: 140px;
+  }
+
+  .hero-text h1 {
+    font-size: 72px;
+  }
+
+  .about p {
+    font-size: 24px;
+  }
+}
+
+/* 🔹 LAPTOP (1200px – 1599px) */
+@media (max-width: 1200px) {
+  .hero {
+    padding: 150px 80px 100px;
+    gap: 80px;
+  }
+
+  .hero-text h1 {
+    font-size: 56px;
+  }
+
+  .about {
+    padding: 100px 10%;
+  }
+}
+
+/* 🔹 TABLET (992px – 1199px) */
+@media (max-width: 992px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 180px 40px 80px;
+    gap: 60px;
+    .hero-text {
+      max-width: 100%;
+    }
+  }
+
+  .hero-img img {
+    width: 320px;
+  }
+
+  .stats {
+    gap: 40px;
+  }
+
+  .skills .skill-box div {
+    padding: 24px 40px;
+    font-size: 18px;
+  }
+
+  .gallery img {
+    width: 280px;
+  }
+}
+
+/* 🔹 MOBILE LARGE (768px – 991px) */
+@media (max-width: 768px) {
+  section {
+    padding: 70px 24px !important;
+  }
+
+  h2 {
+    font-size: 36px !important;
+  }
+
+  .hero-text h1 {
+    font-size: 42px;
+  }
+
+  .hero-text p {
+    font-size: 18px;
+  }
+
+  .stats {
+    flex-direction: column;
+  }
+
+  .stat h3 {
+    font-size: 48px;
+  }
+
+  .others .links {
+    flex-direction: column;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 500px) {
+  .detail {
+    .hero {
+      .hero-img {
+        img {
+          width: min(70vw, 260px);
+          aspect-ratio: 3 / 4;
+          object-fit: cover;
+        }
+      }
+    }
+  }
+}
+/* 🔹 MOBILE SMALL (480px – 767px) */
+@media (max-width: 480px) {
+  .detail {
+    padding-top: 100px;
+    .hero {
+      padding: 160px 16px 60px;
+      gap: 40px;
+
+      .hero-img img {
+        width: 200px;
+        border-radius: 20px;
+      }
+
+      .hero-text h1 {
+        font-size: 34px;
+      }
+
+      .hero-text p {
+        font-size: 16px;
+      }
+      .hero-text {
+        .btn-main {
+          padding: 14px 32px;
+          font-size: 16px;
+        }
+      }
+    }
+    .about {
+      h2 {
+        font-size: 30px;
+      }
+      p {
+        font-size: 17px;
+      }
+    }
+    .stats {
+      .stat {
+        h3 {
+          font-size: 40px;
+        }
+        span {
+          font-weight: 600;
+        }
+      }
+    }
+  }
+
+  .gallery .imgs {
+    gap: 20px;
+  }
+
+  .gallery img {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+
+/* 🔹 EXTRA SMALL (≤ 375px) */
+@media (max-width: 375px) {
+  .hero-text h1 {
+    font-size: 30px;
+  }
+
+  h2 {
+    font-size: 30px !important;
+  }
+
+  .stat h3 {
+    font-size: 40px;
+  }
+}

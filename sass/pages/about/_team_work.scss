@@ -1,0 +1,439 @@
+// * {
+//   margin: 0;
+//   padding: 0;
+//   box-sizing: border-box;
+// }
+
+// body {
+//   font-family: Arial, sans-serif;
+//   background: #0f0f0f;
+// }
+
+// .gallery2 {
+//   padding-top: 100px;
+// }
+
+// .gallery {
+//   padding: 60px 0;
+
+//   &__header {
+//     text-align: center;
+//     margin-bottom: 50px;
+
+//     h2 {
+//       font-size: clamp(28px, 5vw, 42px);
+//       color: #000000;
+//       margin-bottom: 15px;
+//       letter-spacing: 1px;
+//     }
+
+//     p {
+//       max-width: 600px;
+//       margin: auto;
+//       color: #8f8787;
+//       font-size: 16px;
+//       line-height: 1.6;
+//     }
+//   }
+
+//   &__grid {
+//     display: grid;
+//     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+//     gap: 25px;
+//   }
+
+//   &__item {
+//     position: relative;
+//     overflow: hidden;
+//     border-radius: 15px;
+//     cursor: pointer;
+
+//     img {
+//       width: 100%;
+//       height: 100%;
+//       object-fit: cover;
+//       transition: 0.7s ease;
+//       transform: scale(1);
+//     }
+
+//     &:hover img {
+//       transform: scale(1.2) rotate(1deg);
+//       filter: blur(2px);
+//     }
+
+//     &:hover .gallery__overlay {
+//       opacity: 1;
+//       transform: scale(1);
+//     }
+//   }
+
+//   &__overlay {
+//     position: absolute;
+//     inset: 0;
+//     background: rgba(0, 0, 0, 0.65);
+//     display: flex;
+//     flex-direction: column;
+//     justify-content: center;
+//     align-items: center;
+//     text-align: center;
+//     color: #fff;
+
+//     opacity: 0;
+//     transform: scale(0.8);
+//     transition: 0.6s ease;
+
+//     h3 {
+//       font-size: 24px;
+//       margin-bottom: 10px;
+//       animation: fadeUp 0.8s ease forwards;
+//     }
+
+//     p {
+//       font-size: 16px;
+//       margin-bottom: 20px;
+//       opacity: 0.8;
+//     }
+
+//     a {
+//       padding: 10px 25px;
+//       border: 1px solid #fff;
+//       color: #fff;
+//       text-decoration: none;
+//       transition: 0.3s;
+
+//       &:hover {
+//         background: #fff;
+//         color: #000;
+//       }
+//     }
+//   }
+// }
+
+// /* WOW animation */
+// @keyframes fadeUp {
+//   from {
+//     opacity: 0;
+//     transform: translateY(30px);
+//   }
+//   to {
+//     opacity: 1;
+//     transform: translateY(0);
+//   }
+// }
+
+// /* =========================
+//    RESPONSIVE QISM
+// ========================= */
+
+// /* TABLET (max 1024px) */
+// @media (max-width: 1024px) {
+//   .gallery {
+//     padding: 50px 0;
+
+//     &__header {
+//       margin-bottom: 40px;
+
+//       h2 {
+//         font-size: 34px;
+//       }
+//     }
+
+//     &__grid {
+//       gap: 20px;
+//     }
+
+//     &__overlay {
+//       h3 {
+//         font-size: 22px;
+//       }
+
+//       p {
+//         font-size: 15px;
+//       }
+//     }
+//   }
+// }
+
+// /* TELEFON (max 768px) */
+// @media (max-width: 768px) {
+//   .gallery {
+//     padding: 35px 0;
+
+//     &__grid {
+//       grid-template-columns: repeat(2, 1fr);
+//     }
+
+//     &__item {
+//       border-radius: 10px;
+
+//       img {
+//         height: 220px;
+//         width: 151px;
+//         object-fit: cover;
+//         border-radius: 10px;
+//       }
+//     }
+
+//     &__overlay {
+//       border-radius: 10px;
+//       padding: 10px;
+//       height: 225px;
+//       width: 160spx;
+//       h3 {
+//         font-size: 16px;
+//         margin-bottom: 5px;
+//       }
+
+//       p {
+//         font-size: 12px;
+//         margin-bottom: 8px;
+//       }
+
+//       a {
+//         font-size: 12px;
+//         padding: 6px 14px;
+//       }
+//     }
+//   }
+// }
+
+// /* KICHIK TELEFONLAR (max 480px) */
+// @media (max-width: 480px) {
+//   .gallery {
+//     &__header {
+//       h2 {
+//         font-size: 24px;
+//       }
+
+//       p {
+//         font-size: 14px;
+//       }
+//     }
+
+//     &__overlay {
+//       h3 {
+//         font-size: 18px;
+//       }
+//     }
+//   }
+// }
+
+/* =========================
+   RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0f0f0f;
+}
+
+/* =========================
+   GALLERY
+========================= */
+.gallery2 {
+  padding-top: 100px;
+}
+
+.gallery {
+  padding: 60px 0;
+
+  /* HEADER */
+  &__header {
+    text-align: center;
+    margin-bottom: 50px;
+
+    h2 {
+      font-size: clamp(28px, 5vw, 42px);
+      color: #000;
+      margin-bottom: 15px;
+      letter-spacing: 1px;
+    }
+
+    p {
+      max-width: 600px;
+      margin: 0 auto;
+      color: #8f8787;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+  }
+
+  /* GRID */
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+  }
+
+  /* ITEM */
+  &__item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    cursor: pointer;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: 0.7s ease;
+    }
+
+    &:hover img {
+      transform: scale(1.15);
+      filter: blur(2px);
+    }
+
+    &:hover .gallery__overlay {
+      opacity: 1;
+    }
+
+    &:hover .gallery__overlay h3,
+    &:hover .gallery__overlay p,
+    &:hover .gallery__overlay a {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* OVERLAY */
+  &__overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    border-radius: 15px;
+
+    opacity: 0;
+    transition: 0.5s ease;
+
+    .hello {
+      display: flex; /* Flexboxni yoqamiz */
+      flex-direction: column; /* Elementlar ustma-ust joylashsin */
+      justify-content: center; /* Vertikal markazlash */
+      align-items: center;
+    }
+    h3 {
+      font-size: 24px;
+      margin-bottom: 10px;
+      opacity: 0;
+      transition: 0.5s ease;
+      padding-top: 50px;
+    }
+
+    p {
+      font-size: 16px;
+      margin-bottom: 20px;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: 0.6s ease;
+    }
+
+    a {
+      padding: 10px 25px;
+      border: 1px solid #fff;
+      color: #fff;
+      text-decoration: none;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: 0.7s ease;
+
+      &:hover {
+        background: #fff;
+        color: #000;
+      }
+    }
+  }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+/* TABLET */
+@media (max-width: 1024px) {
+  .gallery {
+    padding: 50px 0;
+
+    &__header h2 {
+      font-size: 34px;
+    }
+
+    &__grid {
+      gap: 20px;
+    }
+
+    &__overlay {
+      h3 {
+        font-size: 22px;
+      }
+
+      p {
+        font-size: 15px;
+      }
+    }
+  }
+}
+
+/* PHONE */
+@media (max-width: 768px) {
+  .gallery {
+    padding: 35px 0;
+
+    &__grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    &__item {
+      border-radius: 10px;
+    }
+
+    &__overlay {
+      border-radius: 10px;
+      padding: 10px;
+
+      h3 {
+        font-size: 16px;
+        margin-bottom: 6px;
+      }
+
+      p {
+        font-size: 12px;
+        margin-bottom: 10px;
+      }
+
+      a {
+        font-size: 12px;
+        padding: 6px 14px;
+      }
+    }
+  }
+}
+
+/* SMALL PHONES */
+@media (max-width: 480px) {
+  .gallery {
+    &__header {
+      h2 {
+        font-size: 24px;
+      }
+
+      p {
+        font-size: 14px;
+      }
+    }
+
+    &__overlay h3 {
+      font-size: 18px;
+    }
+  }
+}
